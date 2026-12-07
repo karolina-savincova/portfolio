@@ -77,6 +77,10 @@ body {
     a {
       width: 100%;
       transition: none;
+
+      &:hover {
+        box-shadow: none;
+      }
     }
   }
 }
