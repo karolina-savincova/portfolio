@@ -1,44 +1,21 @@
-import './App.css';
-
 function App() {
   return (
     <>
       <section id="title">
-        <div>
-          <h1> {'{ Karolina Savincova }'} </h1>
-          <p>Full-Stack Developer</p>
-        </div>
+        <h1> {'{ Karolina Savincova }'} </h1>
+        <h2>Full-Stack Developer</h2>
       </section>
-
-      <section id="card-section">
-        <div id="docs">
-          <h2>Work experience</h2>
-          <p>Previous work, current projects, and certifications</p>
-          <ul>
-            <li>
-              <a
-                href="https://www.linkedin.com/in/karolina-savincova/"
-                target="_blank"
-              >
-                LinkedIn
-              </a>
-            </li>
-          </ul>
-        </div>
-        <div id="docs">
-          <h2>Projects</h2>
-          <p>List of personal projects</p>
-          <ul>
-            <li>
-              <a href="https://github.com/karolina-savincova" target="_blank">
-                GitHub
-              </a>
-            </li>
-          </ul>
-        </div>
+      <section id="footer">
+        <a
+          href="https://www.linkedin.com/in/karolina-savincova/"
+          target="_blank"
+        >
+          LinkedIn
+        </a>
+        <a href="https://github.com/karolina-savincova" target="_blank">
+          GitHub
+        </a>
       </section>
-
-      <section id="footer"></section>
     </>
   );
 }
