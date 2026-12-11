@@ -22,7 +22,44 @@
 }
 
 body {
-  background: var(--background-color);
+  background: repeating-conic-gradient(
+    from 3deg at 25% 25%,
+    rgb(0, 0, 0),
+    rgb(0, 0, 0) 5deg 8deg,
+    rgb(42, 5, 67),
+    rgb(255, 255, 255) 15deg 18deg
+  );
+  background-size: 400% 400%;
+  background-position: 60% 30%;
+  mix-blend-mode: difference;
+  animation: BackgroundGradient 80s 3 ease;
+  animation-fill-mode: forwards;
+}
+
+@keyframes BackgroundGradient {
+  0% {
+    background-position: 60% 30%;
+  }
+
+  20% {
+    background-position: 40% 20%;
+  }
+
+  40% {
+    background-position: 30% 60%;
+  }
+
+  60% {
+    background-position: 40% 100%;
+  }
+
+  80% {
+    background-position: 50% 50%;
+  }
+
+  100% {
+    background-position: 60% 30%;
+  }
 }
 
 #title {
