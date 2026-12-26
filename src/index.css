@@ -12,16 +12,19 @@
   box-sizing: border-box;
 }
 
-#root {
+.content {
   max-width: 100%;
   text-align: center;
   display: flex;
   flex-direction: column;
-  color: var(--primary-text-color);
   min-height: 100svh;
+
+  * {
+    color: var(--primary-text-color);
+  }
 }
 
-body {
+.stripes {
   background: repeating-conic-gradient(
     from 3deg at 25% 25%,
     rgb(0, 0, 0),
@@ -31,12 +34,15 @@ body {
   );
   background-size: 400% 400%;
   background-position: 60% 30%;
-  mix-blend-mode: difference;
-  animation: BackgroundGradient 80s 3 ease;
+  animation: StripesAnimation 80s 3 ease;
   animation-fill-mode: forwards;
+
+  * {
+    mix-blend-mode: difference;
+  }
 }
 
-@keyframes BackgroundGradient {
+@keyframes StripesAnimation {
   0% {
     background-position: 60% 30%;
   }
@@ -62,6 +68,39 @@ body {
   }
 }
 
+.colorChange {
+  background: repeating-linear-gradient(
+    rgb(8, 8, 43),
+    rgb(13, 13, 210),
+    rgb(167, 7, 7),
+    rgb(43, 7, 7)
+  );
+  background-size: 400% 400%;
+  animation: ColorChangeAnimation 30s linear 3 alternate;
+}
+
+@keyframes ColorChangeAnimation {
+  0% {
+    background-position: 0% 45%;
+  }
+
+  25% {
+    background-position: 0% 80%;
+  }
+
+  50% {
+    background-position: 0% 45%;
+  }
+
+  75% {
+    background-position: 0% 10%;
+  }
+
+  100% {
+    background-position: 0% 45%;
+  }
+}
+
 #title {
   gap: 12px;
   flex: 1 0 auto;
@@ -83,6 +122,41 @@ body {
 
     @media (max-width: 576px) {
       font-size: 25px;
+    }
+  }
+}
+
+#header {
+  min-height: 40px;
+  display: flex;
+  justify-content: right;
+  flex-direction: row;
+  padding: 20px;
+  gap: 8px;
+
+  button {
+    font-size: 30px;
+    background: none;
+    padding: 6px 12px;
+    transition: box-shadow 2s 20ms;
+    border: none;
+
+    &:hover {
+      box-shadow: 3px 3px 2px var(--primary-text-color);
+    }
+  }
+
+  @media (max-width: 576px) {
+    flex-direction: column;
+    justify-content: center;
+
+    button {
+      width: 100%;
+      transition: none;
+
+      &:hover {
+        box-shadow: none;
+      }
     }
   }
 }
