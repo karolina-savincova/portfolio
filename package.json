@@ -6,12 +6,13 @@
   "type": "module",
   "homepage": "https://karolina-savincova.github.io/portfolio",
   "scripts": {
-    "dev": "vite --host",
+    "dev": "npx vite --host",
     "build": "npx tsc -b && npx vite build",
     "format:check": "npx prettier --check .",
     "format:fix": "npx prettier --write .",
     "lint:check": "npx eslint .",
-    "preview": "vite preview"
+    "test:e2e": "npx playwright test",
+    "preview": "npx vite preview --host"
   },
   "dependencies": {
     "react": "^19.2.4",
@@ -19,6 +20,7 @@
   },
   "devDependencies": {
     "@eslint/js": "^9.39.4",
+    "@playwright/test": "^1.66.1",
     "@types/node": "^24.12.2",
     "@types/react": "^19.2.14",
     "@types/react-dom": "^19.2.3",
