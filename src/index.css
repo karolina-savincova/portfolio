@@ -101,6 +101,15 @@
   }
 }
 
+@media (prefers-reduced-motion: reduce) {
+  .stripes,
+  .stripes::before,
+  .colorChange,
+  .colorChange::before {
+    animation: none;
+  }
+}
+
 #title {
   gap: 12px;
   flex: 1 0 auto;
